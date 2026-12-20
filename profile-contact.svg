@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Contact Cameron Yoshimoto">
+  <rect x="0.75" y="0.75" width="898.5" height="126.5" rx="16" fill="#e8ede8" stroke="#d3ddd4" stroke-width="1.2"/>
+
+  <!-- 左侧来信邀约 -->
+  <text x="48" y="46" fill="#6d7f74" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">SAY HELLO · CONTACT</text>
+  <text x="48" y="82" fill="#19221d" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700">Want to chat, or build something…</text>
+
+  <!-- 中部极简平滑波浪装饰线 -->
+  <path d="M 474 74 C 494 26, 518 26, 534 66 C 550 106, 574 100, 594 44" fill="none" stroke="#8da195" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- 右侧邮箱与斜体署名 -->
+  <text x="852" y="61" text-anchor="end" fill="#202b25" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">daehanro →</text>
+  <text x="852" y="87" text-anchor="end" fill="#68796f" font-family="Georgia, &quot;Times New Roman&quot;, &quot;Songti SC&quot;, serif" font-style="italic" font-size="12.5">Thanks for stopping by.</text>
+</svg>
